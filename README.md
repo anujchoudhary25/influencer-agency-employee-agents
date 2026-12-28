@@ -2,6 +2,10 @@
 
 Tools behind DigiYouth Media's AI "employees": scheduled Claude agents that research brands, pitch them, find creators and log everything to Google Sheets.
 
+## docs/agents/
+
+The prompt for each AI employee, its schedule and the shared rules: see [docs/agents/README.md](docs/agents/README.md). Private details (sheet IDs, contacts, client names) are replaced with `<PLACEHOLDERS>`.
+
 ## tools/
 
 All browser scripts use Playwright with Chromium (`require('playwright')`).
